@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "924662683108",
+    "firebase_url": "https://revicookingmama-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "revicookingmama",
+    "storage_bucket": "revicookingmama.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924662683108:android:369a921bc7c89f3d41a3f1",
+        "android_client_info": {
+          "package_name": "com.ghifarie.cookingmama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwFtGJDZnuqyciT8Zm77R4p2EOBsrAbxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
